@@ -1,0 +1,1 @@
+This project we will study intro to backend
