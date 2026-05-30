@@ -1,0 +1,24 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "backend development",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "https://github.com/Neemasree/INTRO-TO-BACKEND"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neemasree/INTRO-TO-BACKEND.git"
+  },
+  "author": "Neema sree",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Neemasree/INTRO-TO-BACKEND/issues"
+  },
+  "homepage": "https://github.com/Neemasree/INTRO-TO-BACKEND#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.3"
+  }
+}
